@@ -1,0 +1,29 @@
+respawnOnStart = -1;
+loadScreen		= "images\inv.jpg";
+enableDebugConsole = 1;
+class Params
+{
+	class GF_Set_AISkill 
+	{
+		title = "GF_Set_AISkill";
+		values[] = {0,1,2,3,4,5};
+		default = 1;
+		texts[] = {"Easy","Normal","Hard","Very_Hard","Super_Hard","Random"};
+	};
+
+    // Time Acceleration  
+    class TimeAcceleration {
+        title = "Time Acceleration";
+        values[] = {1, 6, 12, 24, 48};
+        texts[] = {"Normal (1x)", "Fast (6x)", "Very Fast (12x)", "Dynamic Day/Night (24x)", "Extreme (48x)"};
+        default = 12;
+    };
+
+    // Weather Type  
+    class WeatherType {
+        title = "Weather Type";
+        values[] = {0, 1, 2};
+        texts[] = {"Vanilla (Default)", "Diverse (Random)", "Chaotic (Extreme)"};
+        default = 1;
+    };
+};

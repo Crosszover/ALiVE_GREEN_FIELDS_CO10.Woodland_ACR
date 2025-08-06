@@ -1,0 +1,2 @@
+_action = ["DeployRPSL","Deploy Rallypoint","",{_num = SL2 nearEntities ['Man',15];if(count _num >1) then{hint "Rallypoint Deployed";"respawn_east_2" setmarkerpos (getpos SL2);} else {hint 'Need more allies nearby to deploy Rally Point'}},{true},{},[], [0,0,0], 100] call ace_interact_menu_fnc_createAction;
+[SL2, 1, ["ACE_SelfActions"], _action] call ace_interact_menu_fnc_addActionToObject;
